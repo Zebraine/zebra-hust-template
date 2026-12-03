@@ -9,6 +9,9 @@
   title-font: ("TeX Gyre Termes", "FandolHei"),
   outlined: false,
   title-size: zh(2),
+  size: zh(-4),
+  title-gap: 2em,
+  leading: 1em,
 ) = {
   pagebreak()
 
@@ -20,10 +23,10 @@
     align(center, text(font: title-font, size: title-size, weight: "bold", title))
   }
 
-  v(2em)
+  v(title-gap)
 
-  set text(font: font, size: zh(-4), lang: "zh")
-  set par(leading: 1em, first-line-indent: 0em)
+  set text(font: font, size: size, lang: "zh")
+  set par(leading: leading, first-line-indent: 0em)
 
   bibliography(source, title: none, full: full, style: style)
 }

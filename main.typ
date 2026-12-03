@@ -1,33 +1,10 @@
-#import "config.typ": report, references, appendix
-#import "modules/figure_setup.typ": img
+#import "modules/report.typ": report, references, appendix, img
 
-// 配置部分
-
-/*
-#let cover_config = (
-  title: [文档标题],
-  course: [课程名称],
-  class: [班级名称],
-  student-id: [学号],
-  name: [作者姓名],
-  teacher: [指导老师],
-  report-date: [报告完成日期],
-  college: [学院名称],
-)
-
-#let outline_config = (
-  depth: 3,
-  font_sizes: (12pt, 12pt, 12pt),
-)
-
-*/
-
+// 课程格式见 presets/course-report.typ，在此填写本次报告的信息。
 #show: report.with(
   preset: "course-report",
-  /*
-  cover: cover_config,
-  outline: outline_config,
-  */
+  // cover: (title: [课程实验报告], name: [张三]),
+  // outline: (depth: 2, font_sizes: (12pt, 12pt)),
 )
 
 // 正文开始

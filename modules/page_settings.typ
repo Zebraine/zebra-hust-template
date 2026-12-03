@@ -1,29 +1,14 @@
-#import "@preview/pointless-size:0.1.3": zh
-#import "header.typ": header_colorful
+#import "../presets/course-report.typ": course-report, header-title
+#import "../presets/course-report/page.typ": course-header, course-footer
 
-#let page-setup(paper: "a4", margin: (top: 9.5em), header-font: "FandolKai", footer-font: "FandolSong", body) = {
+#let page-setup(
+  paper: course-report.page.paper, margin: course-report.page.margin,
+  header-font: "FandolKai", footer-font: "FandolSong", body,
+) = {
   set page(
-    paper: paper,
-    numbering: "1",
-    header: context {
-      let page-num = counter(page).get().first()
-      if page-num >= 2 {
-        text(font: header-font, header_colorful)
-      }
-    },
-    footer: context {
-      let page-num = counter(page).get().first()
-      if page-num >= 2 {
-        grid(
-          columns: (1fr, auto, 1fr),
-          align: (left, center, right),
-          line(length: 95%, stroke: gray),
-          text(font: footer-font, size: zh(4), baseline: -0.3em)[#(page-num - 1)],
-          line(length: 95%, stroke: gray),
-        )
-      }
-    },
-    margin: margin,
+    paper: paper, margin: margin, numbering: course-report.page.numbering,
+    header: course-header(header-title, font: header-font),
+    footer: course-footer(font: footer-font),
   )
   body
 }

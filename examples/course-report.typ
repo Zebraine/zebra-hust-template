@@ -1,5 +1,4 @@
-#import "/config.typ": report, references, appendix
-#import "/modules/figure_setup.typ": img
+#import "/modules/report.typ": report, references, appendix, img
 
 #show: report.with(
   preset: "course-report",

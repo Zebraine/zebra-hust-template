@@ -1,4 +1,4 @@
-#let figure_setup(font: "FandolHei", body) = {
+#let figure_setup(font: "FandolHei", caption-gap: 0.5em, below: 1em, body) = {
   // 创建章节计数器
   let chapter = counter("chapter")
 
@@ -18,11 +18,11 @@
   show figure.where(kind: image): it => {
     set align(center)
     it.body
-    v(0.5em)
+    v(caption-gap)
     text(font: font, weight: "bold")[
       图 #it.counter.display(it.numbering) #h(0.5em) #it.caption.body
     ]
-    v(1em)
+    v(below)
   }
 
   body
