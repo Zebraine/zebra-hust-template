@@ -66,6 +66,7 @@
 
   set text(font: (..font_config.latin, ..font_config.song), size: 12pt, lang: "zh")
   show heading: set text(font: (..font_config.latin, ..font_config.hei))
+  show heading: set block(below: 0.9em)
 
   cover-page(title-font: font_config.cover, font: font_config.cover, ..cover)
   outline_with_sizes(

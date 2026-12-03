@@ -63,7 +63,7 @@ func main() {
   table(
     columns: (auto, auto, auto),
     align: (left, center, center),
-    inset: 8pt,
+    inset: (x: 8pt, y: 6pt),
     stroke: none,
     table.hline(stroke: 0.8pt),
     table.header([*数据组*], [*样本数量*], [*准确率*]),
