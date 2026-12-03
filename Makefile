@@ -15,4 +15,3 @@ watch:
 
 examples:
 	$(TYPST) compile --root . --font-path "$(FONT_PATH)" examples/course-report.typ examples/course-report.pdf
-	$(TYPST) compile --root . --font-path "$(FONT_PATH)" examples/cs-thesis.typ examples/cs-thesis.pdf
