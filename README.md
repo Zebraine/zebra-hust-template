@@ -28,8 +28,7 @@ typst compile --root . --font-path fonts examples/cs-thesis.typ examples/cs-thes
 `main.typ` 顶部放基础配置，下方编写正文。默认配置无需展开，需要时修改 `report` 的参数：
 
 ```typ
-#import "config.typ": report, references, appendix
-#import "modules/figure_setup.typ": img
+#import "modules/report.typ": report, references, appendix, img
 
 #show: report.with(
   preset: "course-report",
