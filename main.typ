@@ -13,7 +13,7 @@
   = 1. 图片示例
 ]
 
-#img(path("assets/images/course-report/go.png"), width: 20%, caption: "这是 Golang, 一个编程语言。")
+#img(path("images/go.png"), width: 20%, caption: "这是 Golang, 一个编程语言。")
 
 == 1.1 子标题
 123

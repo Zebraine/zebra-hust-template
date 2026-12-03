@@ -2,7 +2,17 @@
 
 华中科技大学课程报告与本科毕业设计的非官方 Typst 模板，提供封面、目录、页眉页脚、图表、代码块、参考文献和附录排版。
 
-包含 `course-report` 和 `cs-thesis` 两种配置集，默认使用课程报告。
+## 课程报告预览
+
+封面和正文取自[课程报告示例](examples/course-report.pdf)，参考文献和附录取自[主模板示例](output.pdf)。点击图片可查看大图。
+
+| 封面 | 内容页 |
+| :---: | :---: |
+| [![程序设计实验报告封面](assets/images/course-report/previews/cover.png)](assets/images/course-report/previews/cover.png) | [![包含插图、代码和表格的实验正文](assets/images/course-report/previews/body.png)](assets/images/course-report/previews/body.png) |
+
+| 参考文献 | 附录 |
+| :---: | :---: |
+| [![含期刊、专著和网络资源的参考文献页](assets/images/course-report/previews/references.png)](assets/images/course-report/previews/references.png) | [![附录 A 的实验记录和运行步骤](assets/images/course-report/previews/appendix.png)](assets/images/course-report/previews/appendix.png) |
 
 ## 如何使用
 
@@ -39,11 +49,7 @@ typst compile --root . --font-path fonts examples/cs-thesis.typ examples/cs-thes
 )
 ```
 
-切换配置集可将 `preset` 改为 `"cs-thesis"`，摘要等配置参考 `examples/cs-thesis.typ`。课程报告标题手动编号，毕业设计标题自动编号。高级样式直接修改 `config.typ`，示例数据和文献请替换为自己的内容。
-
 ### 图片、参考文献与附录
-
-图片和文献路径使用 `path(...)`，相对于编写这段代码的文件：
 
 ```typ
 #img(path("images/go.png"), width: 20%, caption: [示例图片])
