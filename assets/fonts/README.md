@@ -22,10 +22,10 @@
 在项目根目录执行 `make`，或：
 
 ```bash
-typst compile --font-path fonts main.typ output.pdf
-typst watch --font-path fonts main.typ output.pdf
+typst compile --font-path assets/fonts main.typ output.pdf
+typst watch --font-path assets/fonts main.typ output.pdf
 ```
 
-Typst 不会因为存在 `fonts/` 就自动加载字体，必须传入 `--font-path fonts`（或设置 `TYPST_FONT_PATHS`）。编辑器预览也需要配置相同的字体搜索目录。
+Typst 不会因为存在 `assets/fonts/` 就自动加载字体，必须传入 `--font-path assets/fonts`（或设置 `TYPST_FONT_PATHS`）。编辑器预览也需要配置相同的字体搜索目录。
 
-可运行 `typst fonts --font-path fonts` 检查已识别的字体。
+可运行 `typst fonts --font-path assets/fonts` 检查已识别的字体。

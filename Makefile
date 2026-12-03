@@ -1,5 +1,5 @@
 TYPST ?= typst
-FONT_PATH ?= fonts
+FONT_PATH ?= assets/fonts
 INPUT ?= main.typ
 OUTPUT ?= output.pdf
 

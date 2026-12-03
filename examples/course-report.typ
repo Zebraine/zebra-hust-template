@@ -22,7 +22,7 @@
 
 使用 Go 编程语言完成本次实验。
 
-#img(path("../images/go.png"), width: 20%, caption: [Go 语言示例图片])
+#img(path("../assets/images/course-report/go.png"), width: 20%, caption: [Go 语言示例图片])
 
 = 2. 实验过程
 
